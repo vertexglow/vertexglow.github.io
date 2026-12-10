@@ -2,3 +2,4 @@
 # When AdMob is set up: AdMob -> Apps -> View all apps -> app-ads.txt -> "How to set up app-ads.txt"
 # shows one line with your publisher ID. Paste it below this comment (and delete nothing else), e.g.:
 #   google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+google.com, pub-3638617481712486, DIRECT, f08c47fec0942fa0
